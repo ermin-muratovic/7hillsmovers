@@ -22,7 +22,7 @@ window.simpleForm = function (id, titleKey) {
       } else if (el.dataset.flag) {
         L.push(`${t(el.dataset.flag)}: ${el.checked ? t("common.yes") : t("common.no")}`);
       } else if (el.value.trim()) {
-        L.push(`${t(el.dataset.label).replace(/ \(.*\)$/, "")}: ${el.value.trim()}`);
+        L.push(`${t(el.dataset.label).replace(/ \(.*\)$/, "").replace(/\?$/, "")}: ${el.value.trim()}`);
       }
     });
     openWhatsApp(L.join("\n"));

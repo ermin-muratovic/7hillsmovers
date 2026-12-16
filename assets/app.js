@@ -48,6 +48,7 @@ window.SITE = {
       <nav class="nav" id="nav">
         ${link("index.html", "nav.home", "home")}
         ${link("transporte.html", "nav.transport", "transport")}
+        ${link("montagem-moveis-lisboa.html", "nav.assembly", "assembly")}
         ${link("empresas.html", "nav.business", "business")}
         ${link("motoristas.html", "nav.drivers", "drivers")}
         <div class="lang" role="group" aria-label="Language">

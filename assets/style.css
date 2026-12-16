@@ -108,7 +108,7 @@ textarea{min-height:110px;resize:vertical}
 @media (max-width:640px){.row2,.row3,.opts{grid-template-columns:1fr}}
 .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
 .choice{position:relative}
-.choice input{position:absolute;opacity:0;pointer-events:none}
+.choice input{position:absolute;opacity:0;pointer-events:none;left:0;top:0;width:1px;height:1px}
 .choice span{display:block;border:1.5px solid #CFCFCF;border-radius:14px;padding:14px 16px;cursor:pointer;font-size:15px;line-height:1.35;transition:all .15s;height:100%}
 .choice span b{display:block;font-family:var(--display);font-size:17px;margin-bottom:2px}
 .choice input:checked + span{border-color:var(--ink);background:var(--ink);color:#fff}
@@ -179,3 +179,40 @@ footer a{text-decoration:none;color:var(--ink)}
 .perk b{font-family:var(--display);display:block;font-size:17px;margin-bottom:4px}
 .perk span{font-size:14px;color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Promo banner (home) */
+.hero-grid > *{min-width:0}
+.promo{display:inline-flex;align-items:center;gap:8px 14px;flex-wrap:wrap;border:1.5px solid var(--ink);border-radius:22px;padding:8px 10px 8px 8px;text-decoration:none;max-width:100%;margin-bottom:26px;font-size:15px;transition:background .15s}
+.promo:hover{background:var(--soft)}
+.promo .new{background:var(--ink);color:#fff;border-radius:999px;padding:3px 12px;font:600 12px var(--body);letter-spacing:.08em;text-transform:uppercase}
+.promo .go{font-weight:600;padding-right:8px}
+
+/* Assembly landing */
+.asm-art{width:100%;max-width:420px;justify-self:center}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+@media (max-width:860px){.packs{grid-template-columns:1fr}}
+.pack{position:relative;border:1.5px solid var(--ink);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px}
+.pack .pp{font-family:var(--display);font-size:30px;font-weight:700}
+.pack p:not(.pp){color:var(--ink-2);font-size:16px}
+.pack.dark{background:var(--ink);color:#fff}
+.pack.dark h3,.pack.dark .pp{color:#fff}
+.pack.dark p:not(.pp){color:#D6D6D6}
+.tag2{position:absolute;top:-13px;left:22px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;font:600 12px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:3px 12px}
+.guide-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+@media (max-width:860px){.guide-grid{grid-template-columns:1fr;gap:20px}}
+.guide{margin:0;border-top:1.5px solid var(--ink)}
+.guide div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.guide dt{color:var(--ink-2)}
+.guide dd{margin:0;font-weight:600;white-space:nowrap}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq details:first-child{border-top:1.5px solid var(--ink)}
+.faq summary{cursor:pointer;font-family:var(--display);font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin-top:10px;color:var(--ink-2)}
+.paths.four{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1060px){.paths.four{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.paths.four{grid-template-columns:1fr}}
+.form-wrap > *{min-width:0}
+.row2 > *,.row3 > *{min-width:0} input{min-width:0}

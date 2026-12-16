@@ -16,56 +16,56 @@
 <main>
   <section class="page-head">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="b.eyebrow"></p>
-      <h1 style="font-size:clamp(38px,5.5vw,64px);margin-top:10px;max-width:900px" data-i18n="b.title"></h1>
-      <p data-i18n="b.lead"></p>
+      <p class="eyebrow" data-i18n="b.eyebrow">Empresas</p>
+      <h1 style="font-size:clamp(38px,5.5vw,64px);margin-top:10px;max-width:900px" data-i18n="b.title">Transporte recorrente para o seu negócio</h1>
+      <p data-i18n="b.lead">Encomendas, paletes, rotas fixas ou picos de época. Uma carrinha grande com motorista, quando precisar.</p>
     </div>
   </section>
 
   <div class="wrap" style="padding:40px 24px 80px;max-width:860px">
     <div class="perks">
-      <div class="perk"><b data-i18n="b.perk1"></b><span data-i18n="b.perk1.s"></span></div>
-      <div class="perk"><b data-i18n="b.perk2"></b><span data-i18n="b.perk2.s"></span></div>
-      <div class="perk"><b data-i18n="b.perk3"></b><span data-i18n="b.perk3.s"></span></div>
+      <div class="perk"><b data-i18n="b.perk1">Carrinha grande</b><span data-i18n="b.perk1.s">Sprinter longa, até ~14 m³ e ~1.200 kg</span></div>
+      <div class="perk"><b data-i18n="b.perk2">Horários fixos</b><span data-i18n="b.perk2.s">Diário, semanal ou por campanha</span></div>
+      <div class="perk"><b data-i18n="b.perk3">Fatura com NIF</b><span data-i18n="b.perk3.s">Faturação simples e mensal</span></div>
     </div>
 
-    <h2 style="font-size:30px;margin-bottom:22px" data-i18n="b.form.h"></h2>
+    <h2 style="font-size:30px;margin-bottom:22px" data-i18n="b.form.h">Fale-nos do seu transporte</h2>
     <form id="bform" novalidate>
       <div class="row2">
-        <div class="field"><label for="company" data-i18n="b.company"></label><input id="company" name="company" required data-label="b.company"></div>
-        <div class="field"><label for="nif" data-i18n="b.nif"></label><input id="nif" name="nif" data-label="b.nif"></div>
+        <div class="field"><label for="company" data-i18n="b.company">Empresa</label><input id="company" name="company" required data-label="b.company"></div>
+        <div class="field"><label for="nif" data-i18n="b.nif">NIF (opcional)</label><input id="nif" name="nif" data-label="b.nif"></div>
       </div>
       <div class="row2">
-        <div class="field"><label for="contact" data-i18n="b.contact"></label><input id="contact" name="contact" required data-label="b.contact"></div>
-        <div class="field"><label for="phone" data-i18n="common.phone"></label><input id="phone" name="phone" type="tel" required placeholder="+351 …" data-label="common.phone"></div>
+        <div class="field"><label for="contact" data-i18n="b.contact">Pessoa de contacto</label><input id="contact" name="contact" required data-label="b.contact"></div>
+        <div class="field"><label for="phone" data-i18n="common.phone">Telefone</label><input id="phone" name="phone" type="tel" required placeholder="+351 …" data-label="common.phone"></div>
       </div>
-      <div class="field"><label for="email" data-i18n="common.email"></label><input id="email" name="email" type="email" data-label="common.email"></div>
+      <div class="field"><label for="email" data-i18n="common.email">Email (opcional)</label><input id="email" name="email" type="email" data-label="common.email"></div>
 
-      <label data-i18n="b.type"></label>
+      <label data-i18n="b.type">O que transportamos?</label>
       <div class="choices" style="margin-bottom:16px" data-group="b.type">
-        <label class="choice"><input type="radio" name="type" value="parcels" checked><span><b data-i18n="b.type.parcels"></b></span></label>
-        <label class="choice"><input type="radio" name="type" value="pallets"><span><b data-i18n="b.type.pallets"></b></span></label>
-        <label class="choice"><input type="radio" name="type" value="goods"><span><b data-i18n="b.type.goods"></b></span></label>
-        <label class="choice"><input type="radio" name="type" value="other"><span><b data-i18n="b.type.other"></b></span></label>
+        <label class="choice"><input type="radio" name="type" value="parcels" checked><span><b data-i18n="b.type.parcels">Encomendas / e-commerce</b></span></label>
+        <label class="choice"><input type="radio" name="type" value="pallets"><span><b data-i18n="b.type.pallets">Paletes</b></span></label>
+        <label class="choice"><input type="radio" name="type" value="goods"><span><b data-i18n="b.type.goods">Mercadoria / material</b></span></label>
+        <label class="choice"><input type="radio" name="type" value="other"><span><b data-i18n="b.type.other">Outro</b></span></label>
       </div>
 
-      <label data-i18n="b.freq"></label>
+      <label data-i18n="b.freq">Frequência</label>
       <div class="choices" style="margin-bottom:16px" data-group="b.freq">
-        <label class="choice"><input type="radio" name="freq" value="daily" checked><span><b data-i18n="b.freq.daily"></b></span></label>
-        <label class="choice"><input type="radio" name="freq" value="weekly"><span><b data-i18n="b.freq.weekly"></b></span></label>
-        <label class="choice"><input type="radio" name="freq" value="monthly"><span><b data-i18n="b.freq.monthly"></b></span></label>
+        <label class="choice"><input type="radio" name="freq" value="daily" checked><span><b data-i18n="b.freq.daily">Diária</b></span></label>
+        <label class="choice"><input type="radio" name="freq" value="weekly"><span><b data-i18n="b.freq.weekly">Algumas vezes por semana</b></span></label>
+        <label class="choice"><input type="radio" name="freq" value="monthly"><span><b data-i18n="b.freq.monthly">Mensal / pontual</b></span></label>
       </div>
 
-      <div class="field"><label for="volume" data-i18n="b.volume"></label><input id="volume" name="volume" data-i18n-ph="b.volume.ph" data-label="b.volume"></div>
+      <div class="field"><label for="volume" data-i18n="b.volume">Volume aproximado</label><input id="volume" name="volume" data-i18n-ph="b.volume.ph" placeholder="Ex.: 80 encomendas/dia ou 4 paletes/semana" data-label="b.volume"></div>
       <div class="row2">
-        <div class="field"><label for="pickup" data-i18n="b.pickup"></label><input id="pickup" name="pickup" required data-i18n-ph="b.pickup.ph" data-label="b.pickup"></div>
-        <div class="field"><label for="delivery" data-i18n="b.delivery"></label><input id="delivery" name="delivery" required data-i18n-ph="b.delivery.ph" data-label="b.delivery"></div>
+        <div class="field"><label for="pickup" data-i18n="b.pickup">Zona de recolha</label><input id="pickup" name="pickup" required data-i18n-ph="b.pickup.ph" placeholder="Ex.: armazém em Loures" data-label="b.pickup"></div>
+        <div class="field"><label for="delivery" data-i18n="b.delivery">Zonas de entrega</label><input id="delivery" name="delivery" required data-i18n-ph="b.delivery.ph" placeholder="Ex.: Lisboa e Margem Sul" data-label="b.delivery"></div>
       </div>
-      <div class="field"><label for="start" data-i18n="b.start"></label><input id="start" name="start" type="date" data-label="b.start"></div>
-      <div class="field"><label for="msg" data-i18n="common.message"></label><textarea id="msg" name="msg" data-label="common.message"></textarea></div>
+      <div class="field"><label for="start" data-i18n="b.start">Início desejado</label><input id="start" name="start" type="date" data-label="b.start"></div>
+      <div class="field"><label for="msg" data-i18n="common.message">Mensagem (opcional)</label><textarea id="msg" name="msg" data-label="common.message"></textarea></div>
       <div class="error-msg"></div>
-      <button class="btn" type="submit" data-wa-icon style="margin-top:6px"><span data-i18n="common.send"></span></button>
-      <p class="hint" data-i18n="common.review.p"></p>
+      <button class="btn" type="submit" data-wa-icon style="margin-top:6px"><span data-i18n="common.send">Enviar por WhatsApp</span></button>
+      <p class="hint" data-i18n="common.review.p">Ao enviar, o WhatsApp abre com esta mensagem já escrita. É só carregar em enviar.</p>
     </form>
   </div>
 </main>

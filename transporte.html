@@ -16,103 +16,103 @@
 <main>
   <section class="page-head">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="t.eyebrow"></p>
-      <h1 style="font-size:clamp(38px,5.5vw,64px);margin-top:10px" data-i18n="t.title"></h1>
-      <p data-i18n="t.lead"></p>
+      <p class="eyebrow" data-i18n="t.eyebrow">Transporte único</p>
+      <h1 style="font-size:clamp(38px,5.5vw,64px);margin-top:10px" data-i18n="t.title">O que vamos levar?</h1>
+      <p data-i18n="t.lead">Responda a umas perguntas rápidas. Leva 2 minutos e recebe a resposta por WhatsApp.</p>
     </div>
   </section>
 
   <div class="wrap form-wrap">
     <ol class="steps">
-      <li><span class="n">1</span><span class="t" data-i18n="t.s1"></span></li>
-      <li><span class="n">2</span><span class="t" data-i18n="t.s2"></span></li>
-      <li><span class="n">3</span><span class="t" data-i18n="t.s3"></span></li>
-      <li><span class="n">4</span><span class="t" data-i18n="t.s4"></span></li>
-      <li><span class="n">5</span><span class="t" data-i18n="t.s5"></span></li>
+      <li><span class="n">1</span><span class="t" data-i18n="t.s1">Serviço</span></li>
+      <li><span class="n">2</span><span class="t" data-i18n="t.s2">Artigos</span></li>
+      <li><span class="n">3</span><span class="t" data-i18n="t.s3">Moradas</span></li>
+      <li><span class="n">4</span><span class="t" data-i18n="t.s4">Data e ajuda</span></li>
+      <li><span class="n">5</span><span class="t" data-i18n="t.s5">Contacto</span></li>
     </ol>
 
     <form id="tform" novalidate>
       <!-- 1 service -->
       <div class="step">
-        <h2 data-i18n="t.svc.h"></h2><p class="muted" data-i18n="t.svc.p"></p>
+        <h2 data-i18n="t.svc.h">Que tipo de serviço?</h2><p class="muted" data-i18n="t.svc.p">Escolha o que mais se aproxima.</p>
         <div class="choices">
-          <label class="choice"><input type="radio" name="service" value="item" required checked><span><b data-i18n="t.svc.item"></b><em data-i18n="t.svc.item.s" style="font-style:normal"></em></span></label>
-          <label class="choice"><input type="radio" name="service" value="small"><span><b data-i18n="t.svc.small"></b><em data-i18n="t.svc.small.s" style="font-style:normal"></em></span></label>
-          <label class="choice"><input type="radio" name="service" value="full"><span><b data-i18n="t.svc.full"></b><em data-i18n="t.svc.full.s" style="font-style:normal"></em></span></label>
-          <label class="choice"><input type="radio" name="service" value="moto"><span><b data-i18n="t.svc.moto"></b><em data-i18n="t.svc.moto.s" style="font-style:normal"></em></span></label>
-          <label class="choice"><input type="radio" name="service" value="other"><span><b data-i18n="t.svc.other"></b><em data-i18n="t.svc.other.s" style="font-style:normal"></em></span></label>
+          <label class="choice"><input type="radio" name="service" value="item" required checked><span><b data-i18n="t.svc.item">Um ou poucos artigos</b><em data-i18n="t.svc.item.s" style="font-style:normal">Sofá, cama, máquina…</em></span></label>
+          <label class="choice"><input type="radio" name="service" value="small"><span><b data-i18n="t.svc.small">Pequena mudança</b><em data-i18n="t.svc.small.s" style="font-style:normal">Estúdio ou T1</em></span></label>
+          <label class="choice"><input type="radio" name="service" value="full"><span><b data-i18n="t.svc.full">Mudança completa</b><em data-i18n="t.svc.full.s" style="font-style:normal">T2 ou maior</em></span></label>
+          <label class="choice"><input type="radio" name="service" value="moto"><span><b data-i18n="t.svc.moto">Mota ou scooter</b><em data-i18n="t.svc.moto.s" style="font-style:normal">Transporte seguro</em></span></label>
+          <label class="choice"><input type="radio" name="service" value="other"><span><b data-i18n="t.svc.other">Outro</b><em data-i18n="t.svc.other.s" style="font-style:normal">Conte-nos abaixo</em></span></label>
         </div>
         <div class="error-msg"></div>
-        <div class="step-nav"><span></span><button class="btn" data-next data-i18n="common.next"></button></div>
+        <div class="step-nav"><span></span><button class="btn" data-next data-i18n="common.next">Seguinte →</button></div>
       </div>
 
       <!-- 2 items -->
       <div class="step">
-        <h2 data-i18n="t.items.h"></h2><p class="muted" data-i18n="t.items.p"></p>
-        <div class="field"><label for="desc" data-i18n="t.items.desc"></label>
-          <textarea id="desc" name="desc" required data-i18n-ph="t.items.desc.ph"></textarea></div>
+        <h2 data-i18n="t.items.h">Descreva os artigos</h2><p class="muted" data-i18n="t.items.p">Quanto mais detalhe, mais certo o preço.</p>
+        <div class="field"><label for="desc" data-i18n="t.items.desc">Descrição dos artigos</label>
+          <textarea id="desc" name="desc" required data-i18n-ph="t.items.desc.ph" placeholder="Ex.: 1 sofá de 3 lugares, 1 frigorífico, 10 caixas"></textarea></div>
         <div class="row2">
-          <div class="field"><label for="size" data-i18n="t.items.size"></label><input id="size" name="size" data-i18n-ph="t.items.size.ph"></div>
-          <div class="field"><label for="weight" data-i18n="t.items.weight"></label><input id="weight" name="weight" data-i18n-ph="t.items.weight.ph"></div>
+          <div class="field"><label for="size" data-i18n="t.items.size">Tamanho aproximado do maior artigo</label><input id="size" name="size" data-i18n-ph="t.items.size.ph" placeholder="Ex.: 220 × 90 × 80 cm"></div>
+          <div class="field"><label for="weight" data-i18n="t.items.weight">Peso total aproximado</label><input id="weight" name="weight" data-i18n-ph="t.items.weight.ph" placeholder="Ex.: 150 kg"></div>
         </div>
-        <div class="field"><label data-i18n="t.items.photos"></label>
-          <div class="drop" id="t-drop" role="button" tabindex="0" style="padding:18px"><div class="ico" style="font-size:26px">📸</div><strong data-i18n="q.drop" style="font-size:16px"></strong></div>
+        <div class="field"><label data-i18n="t.items.photos">Fotos (opcional)</label>
+          <div class="drop" id="t-drop" role="button" tabindex="0" style="padding:18px"><div class="ico" style="font-size:26px">📸</div><strong data-i18n="q.drop" style="font-size:16px">Tire ou carregue uma foto</strong></div>
           <input type="file" id="t-file" accept="image/*" multiple hidden>
           <div class="thumbs" id="t-thumbs"></div>
-          <p class="hint" data-i18n="t.items.photos.hint"></p>
+          <p class="hint" data-i18n="t.items.photos.hint">As fotos não seguem automaticamente: envie-as no chat do WhatsApp depois de abrir.</p>
         </div>
         <div class="error-msg"></div>
-        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back"></button><button class="btn" data-next data-i18n="common.next"></button></div>
+        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back">← Voltar</button><button class="btn" data-next data-i18n="common.next">Seguinte →</button></div>
       </div>
 
       <!-- 3 addresses -->
       <div class="step">
-        <h2 data-i18n="t.addr.h"></h2><p class="muted" data-i18n="t.addr.p"></p>
-        <div class="field"><label for="from" data-i18n="t.addr.from"></label><input id="from" name="from" required data-i18n-ph="t.addr.ph.from"></div>
+        <h2 data-i18n="t.addr.h">De onde para onde?</h2><p class="muted" data-i18n="t.addr.p">Basta a localidade ou o código postal.</p>
+        <div class="field"><label for="from" data-i18n="t.addr.from">Recolha</label><input id="from" name="from" required data-i18n-ph="t.addr.ph.from" placeholder="Ex.: Lisboa, Arroios"></div>
         <div class="row2">
-          <div class="field"><label for="fromFloor" data-i18n="t.addr.floor"></label><input id="fromFloor" name="fromFloor" type="number" min="-2" max="30" value="0"></div>
-          <div class="field"><label for="fromLift" data-i18n="t.addr.lift"></label><select id="fromLift" name="fromLift"><option data-i18n="common.no"></option><option data-i18n="common.yes"></option></select></div>
+          <div class="field"><label for="fromFloor" data-i18n="t.addr.floor">Andar</label><input id="fromFloor" name="fromFloor" type="number" min="-2" max="30" value="0"></div>
+          <div class="field"><label for="fromLift" data-i18n="t.addr.lift">Elevador</label><select id="fromLift" name="fromLift"><option data-i18n="common.no">Não</option><option data-i18n="common.yes">Sim</option></select></div>
         </div>
-        <div class="field" style="margin-top:8px"><label for="to" data-i18n="t.addr.to"></label><input id="to" name="to" required data-i18n-ph="t.addr.ph.to"></div>
+        <div class="field" style="margin-top:8px"><label for="to" data-i18n="t.addr.to">Entrega</label><input id="to" name="to" required data-i18n-ph="t.addr.ph.to" placeholder="Ex.: Porto, Matosinhos"></div>
         <div class="row2">
-          <div class="field"><label for="toFloor" data-i18n="t.addr.floor"></label><input id="toFloor" name="toFloor" type="number" min="-2" max="30" value="0"></div>
-          <div class="field"><label for="toLift" data-i18n="t.addr.lift"></label><select id="toLift" name="toLift"><option data-i18n="common.no"></option><option data-i18n="common.yes"></option></select></div>
+          <div class="field"><label for="toFloor" data-i18n="t.addr.floor">Andar</label><input id="toFloor" name="toFloor" type="number" min="-2" max="30" value="0"></div>
+          <div class="field"><label for="toLift" data-i18n="t.addr.lift">Elevador</label><select id="toLift" name="toLift"><option data-i18n="common.no">Não</option><option data-i18n="common.yes">Sim</option></select></div>
         </div>
         <div class="error-msg"></div>
-        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back"></button><button class="btn" data-next data-i18n="common.next"></button></div>
+        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back">← Voltar</button><button class="btn" data-next data-i18n="common.next">Seguinte →</button></div>
       </div>
 
       <!-- 4 date & help -->
       <div class="step">
-        <h2 data-i18n="t.date.h"></h2><p class="muted" data-i18n="t.date.p"></p>
+        <h2 data-i18n="t.date.h">Quando e com que ajuda?</h2><p class="muted" data-i18n="t.date.p">Datas flexíveis costumam ficar mais baratas.</p>
         <div class="row2">
-          <div class="field"><label for="date" data-i18n="t.date.date"></label><input id="date" name="date" type="date"></div>
-          <div class="field" style="display:flex;align-items:flex-end"><label class="check" style="margin-bottom:14px"><input type="checkbox" name="flex"> <span data-i18n="t.date.flex"></span></label></div>
+          <div class="field"><label for="date" data-i18n="t.date.date">Data preferida</label><input id="date" name="date" type="date"></div>
+          <div class="field" style="display:flex;align-items:flex-end"><label class="check" style="margin-bottom:14px"><input type="checkbox" name="flex"> <span data-i18n="t.date.flex">As minhas datas são flexíveis</span></label></div>
         </div>
-        <label style="margin-top:6px" data-i18n="t.help.h"></label>
+        <label style="margin-top:6px" data-i18n="t.help.h">Carga e descarga</label>
         <div class="choices">
-          <label class="choice"><input type="radio" name="help" value="none" required><span><b data-i18n="t.help.none"></b><em data-i18n="t.help.none.s" style="font-style:normal"></em></span></label>
-          <label class="choice"><input type="radio" name="help" value="driver" checked><span><b data-i18n="t.help.driver"></b><em data-i18n="t.help.driver.s" style="font-style:normal"></em></span></label>
-          <label class="choice"><input type="radio" name="help" value="two"><span><b data-i18n="t.help.two"></b><em data-i18n="t.help.two.s" style="font-style:normal"></em></span></label>
+          <label class="choice"><input type="radio" name="help" value="none" required><span><b data-i18n="t.help.none">Só transporte</b><em data-i18n="t.help.none.s" style="font-style:normal">Eu carrego e descarrego</em></span></label>
+          <label class="choice"><input type="radio" name="help" value="driver" checked><span><b data-i18n="t.help.driver">Motorista ajuda</b><em data-i18n="t.help.driver.s" style="font-style:normal">Eu ajudo também</em></span></label>
+          <label class="choice"><input type="radio" name="help" value="two"><span><b data-i18n="t.help.two">2 pessoas</b><em data-i18n="t.help.two.s" style="font-style:normal">Não preciso de ajudar</em></span></label>
         </div>
-        <label class="check" style="margin-top:16px"><input type="checkbox" name="assembly"> <span data-i18n="t.help.pack"></span></label>
+        <label class="check" style="margin-top:16px"><input type="checkbox" name="assembly"> <span data-i18n="t.help.pack">Precisa de desmontagem/montagem de móveis</span></label>
         <div class="error-msg"></div>
-        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back"></button><button class="btn" data-next data-i18n="common.next"></button></div>
+        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back">← Voltar</button><button class="btn" data-next data-i18n="common.next">Seguinte →</button></div>
       </div>
 
       <!-- 5 contact + review -->
       <div class="step">
-        <h2 data-i18n="t.contact.h"></h2><p class="muted" data-i18n="t.contact.p"></p>
+        <h2 data-i18n="t.contact.h">Para onde enviamos o orçamento?</h2><p class="muted" data-i18n="t.contact.p">Confirmamos o preço e a hora por WhatsApp.</p>
         <div class="row2">
-          <div class="field"><label for="name" data-i18n="common.name"></label><input id="name" name="name" required autocomplete="name"></div>
-          <div class="field"><label for="phone" data-i18n="common.phone"></label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+351 …"></div>
+          <div class="field"><label for="name" data-i18n="common.name">Nome</label><input id="name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="phone" data-i18n="common.phone">Telefone</label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+351 …"></div>
         </div>
-        <div class="field"><label for="msg" data-i18n="common.message"></label><textarea id="msg" name="msg" style="min-height:80px"></textarea></div>
-        <label data-i18n="common.review"></label>
+        <div class="field"><label for="msg" data-i18n="common.message">Mensagem (opcional)</label><textarea id="msg" name="msg" style="min-height:80px"></textarea></div>
+        <label data-i18n="common.review">Resumo</label>
         <div class="summary" id="t-summary"></div>
-        <p class="hint" data-i18n="common.review.p"></p>
+        <p class="hint" data-i18n="common.review.p">Ao enviar, o WhatsApp abre com esta mensagem já escrita. É só carregar em enviar.</p>
         <div class="error-msg"></div>
-        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back"></button><button class="btn" id="t-send" data-wa-icon><span data-i18n="common.send"></span></button></div>
+        <div class="step-nav"><button class="btn ghost" data-back data-i18n="common.back">← Voltar</button><button class="btn" id="t-send" data-wa-icon><span data-i18n="common.send">Enviar por WhatsApp</span></button></div>
       </div>
     </form>
   </div>

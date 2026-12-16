@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ermin-muratovic.github.io/7hillsmovers/sitemap.xml

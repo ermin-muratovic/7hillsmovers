@@ -17,13 +17,14 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow" data-i18n="hero.eyebrow"></p>
-        <h1 style="margin-top:14px" data-i18n="hero.title"></h1>
-        <p class="lead" data-i18n="hero.lead"></p>
-        <p class="gag" data-i18n="hero.gag"></p>
+        <a class="promo" href="montagem-moveis-lisboa.html"><span class="new" data-i18n="promo.new">Novo</span><span data-i18n="promo.text">Recolha na IKEA, entrega e montagem num só serviço.</span><span class="go" data-i18n="promo.cta">Ver montagem →</span></a>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Mudanças e transportes · Lisboa</p>
+        <h1 style="margin-top:14px" data-i18n="hero.title">Movemos colinas.</h1>
+        <p class="lead" data-i18n="hero.lead">Mudanças, móveis e transportes em Lisboa e por todo o país. Tire uma foto e receba uma estimativa em segundos.</p>
+        <p class="gag" data-i18n="hero.gag">Sete colinas por dia. Às vezes até montanhas.</p>
         <div class="hero-ctas">
-          <a class="btn" href="transporte.html" data-i18n="hero.cta1"></a>
-          <a class="btn ghost" href="#" data-wa-direct data-wa-icon><span data-i18n="hero.cta2"></span></a>
+          <a class="btn" href="transporte.html" data-i18n="hero.cta1">Pedir transporte</a>
+          <a class="btn ghost" href="#" data-wa-direct data-wa-icon><span data-i18n="hero.cta2">Falar no WhatsApp</span></a>
         </div>
         <svg class="hills" viewBox="0 0 520 110" aria-hidden="true">
           <path d="M0 110 L0 92 L38 60 L70 84 L112 38 L150 74 L190 50 L226 80 L268 26 L310 72 L350 46 L388 82 L432 40 L476 76 L520 58 L520 110 Z" fill="#0A0A0A"/>
@@ -32,49 +33,49 @@
 
       <!-- Featured: AI photo quote -->
       <div class="quote" id="quote">
-        <div class="quote-head"><h3 data-i18n="q.title"></h3><span class="badge" data-i18n="q.badge"></span></div>
+        <div class="quote-head"><h3 data-i18n="q.title">Foto → Orçamento</h3><span class="badge" data-i18n="q.badge">IA · Demo</span></div>
         <div class="quote-body">
           <div class="drop" id="q-drop" role="button" tabindex="0">
             <div class="ico">📸</div>
-            <strong data-i18n="q.drop"></strong>
-            <span data-i18n="q.dropsub"></span>
+            <strong data-i18n="q.drop">Tire ou carregue uma foto</strong>
+            <span data-i18n="q.dropsub">Sofá, cama, frigorífico, caixas… a IA reconhece os artigos</span>
           </div>
           <input type="file" id="q-file" accept="image/*" multiple hidden>
           <div class="thumbs" id="q-thumbs"></div>
-          <button class="btn block" id="q-analyze" type="button" style="margin-top:14px" disabled data-i18n="q.analyze"></button>
+          <button class="btn block" id="q-analyze" type="button" style="margin-top:14px" disabled data-i18n="q.analyze">Analisar com IA</button>
           <p class="status" id="q-status"></p>
-          <p style="font-size:14px;margin-top:4px"><a href="#" id="q-manual" class="muted" data-i18n="q.manual"></a></p>
+          <p style="font-size:14px;margin-top:4px"><a href="#" id="q-manual" class="muted" data-i18n="q.manual">Sem foto? Adicione os artigos à mão</a></p>
 
           <div id="q-items-wrap" hidden>
             <div class="items" id="q-items"></div>
             <div class="add-row">
               <select id="q-add" aria-label="Add item"></select>
-              <button class="btn ghost" type="button" id="q-addbtn" data-i18n="q.addbtn" style="padding:10px 18px"></button>
+              <button class="btn ghost" type="button" id="q-addbtn" data-i18n="q.addbtn" style="padding:10px 18px">Adicionar</button>
             </div>
             <div class="opts">
-              <div class="full"><label for="q-route" data-i18n="q.route"></label>
+              <div class="full"><label for="q-route" data-i18n="q.route">Percurso</label>
                 <select id="q-route">
-                  <option value="city" data-i18n="q.route.city"></option>
-                  <option value="area" data-i18n="q.route.area"></option>
-                  <option value="long" data-i18n="q.route.long"></option>
+                  <option value="city" data-i18n="q.route.city">Dentro de Lisboa</option>
+                  <option value="area" data-i18n="q.route.area">Grande Lisboa (até 40 km)</option>
+                  <option value="long" data-i18n="q.route.long">Longa distância (Porto, Algarve…)</option>
                 </select></div>
-              <div><label for="q-help" data-i18n="q.help"></label>
+              <div><label for="q-help" data-i18n="q.help">Carga e descarga</label>
                 <select id="q-help">
-                  <option value="driver" data-i18n="q.help.driver"></option>
-                  <option value="none" data-i18n="q.help.none"></option>
-                  <option value="two" data-i18n="q.help.two"></option>
+                  <option value="driver" data-i18n="q.help.driver">O motorista ajuda</option>
+                  <option value="none" data-i18n="q.help.none">Só transporte</option>
+                  <option value="two" data-i18n="q.help.two">2 pessoas carregam</option>
                 </select></div>
-              <div><label for="q-floors" data-i18n="q.floors"></label>
+              <div><label for="q-floors" data-i18n="q.floors">Andares sem elevador (recolha + entrega)</label>
                 <input id="q-floors" type="number" min="0" max="20" value="0" inputmode="numeric"></div>
             </div>
-            <p class="status" id="q-empty" data-i18n="q.empty"></p>
+            <p class="status" id="q-empty" data-i18n="q.empty">Adicione pelo menos um artigo para ver a estimativa.</p>
             <div class="result" id="q-result" hidden>
-              <div class="eyebrow" style="color:#A8A8A8" data-i18n="q.estimate"></div>
+              <div class="eyebrow" style="color:#A8A8A8" data-i18n="q.estimate">Estimativa</div>
               <div class="price" id="q-price"></div>
               <div class="meta" id="q-meta"></div>
               <div class="bar"><i id="q-bar"></i></div>
-              <p class="note" data-i18n="q.note"></p>
-              <button class="btn block" type="button" id="q-book" data-wa-icon><span data-i18n="q.book"></span></button>
+              <p class="note" data-i18n="q.note">Estimativa indicativa (demo). O preço final é confirmado por WhatsApp.</p>
+              <button class="btn block" type="button" id="q-book" data-wa-icon><span data-i18n="q.book">Confirmar por WhatsApp</span></button>
             </div>
           </div>
         </div>
@@ -84,45 +85,48 @@
 
   <section class="block">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="paths.eyebrow"></p>
-      <h2 style="margin-top:10px" data-i18n="paths.title"></h2>
-      <div class="paths">
+      <p class="eyebrow" data-i18n="paths.eyebrow">Como podemos ajudar</p>
+      <h2 style="margin-top:10px" data-i18n="paths.title">Escolha o seu caminho</h2>
+      <div class="paths four">
         <a class="path" href="transporte.html">
-          <span class="tag" data-i18n="paths.one.tag"></span><h3 data-i18n="paths.one.title"></h3>
-          <p data-i18n="paths.one.text"></p><span class="go" data-i18n="paths.go"></span></a>
+          <span class="tag" data-i18n="paths.one.tag">Particulares</span><h3 data-i18n="paths.one.title">Transporte único</h3>
+          <p data-i18n="paths.one.text">Um sofá, uma máquina de lavar ou uma pequena mudança. Diga-nos o que é, onde e quando.</p><span class="go" data-i18n="paths.go">Começar →</span></a>
+        <a class="path" href="montagem-moveis-lisboa.html">
+          <span class="tag" data-i18n="paths.asm.tag">Montagem</span><h3 data-i18n="paths.asm.title">Recolha IKEA + montagem</h3>
+          <p data-i18n="paths.asm.text">Vamos buscar à IKEA, entregamos em casa e montamos tudo. Leve as embalagens connosco.</p><span class="go" data-i18n="paths.go">Começar →</span></a>
         <a class="path" href="empresas.html">
-          <span class="tag" data-i18n="paths.biz.tag"></span><h3 data-i18n="paths.biz.title"></h3>
-          <p data-i18n="paths.biz.text"></p><span class="go" data-i18n="paths.go"></span></a>
+          <span class="tag" data-i18n="paths.biz.tag">Empresas</span><h3 data-i18n="paths.biz.title">Transporte recorrente</h3>
+          <p data-i18n="paths.biz.text">Encomendas, paletes ou rotas fixas. Uma carrinha e um motorista para o seu negócio, dia a dia ou semana a semana.</p><span class="go" data-i18n="paths.go">Começar →</span></a>
         <a class="path" href="motoristas.html">
-          <span class="tag" data-i18n="paths.drv.tag"></span><h3 data-i18n="paths.drv.title"></h3>
-          <p data-i18n="paths.drv.text"></p><span class="go" data-i18n="paths.go"></span></a>
+          <span class="tag" data-i18n="paths.drv.tag">Carreiras</span><h3 data-i18n="paths.drv.title">Conduza connosco</h3>
+          <p data-i18n="paths.drv.text">Nós temos a carrinha. Procuramos motoristas de confiança para crescer connosco.</p><span class="go" data-i18n="paths.go">Começar →</span></a>
       </div>
     </div>
   </section>
 
   <section class="block">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="how.eyebrow"></p>
-      <h2 style="margin-top:10px" data-i18n="how.title"></h2>
+      <p class="eyebrow" data-i18n="how.eyebrow">Simples</p>
+      <h2 style="margin-top:10px" data-i18n="how.title">Três passos e está feito</h2>
       <div class="how">
-        <div><div class="num">01</div><h3 data-i18n="how.1.t"></h3><p data-i18n="how.1.p"></p></div>
-        <div><div class="num">02</div><h3 data-i18n="how.2.t"></h3><p data-i18n="how.2.p"></p></div>
-        <div><div class="num">03</div><h3 data-i18n="how.3.t"></h3><p data-i18n="how.3.p"></p></div>
+        <div><div class="num">01</div><h3 data-i18n="how.1.t">Foto ou formulário</h3><p data-i18n="how.1.p">Carregue uma foto ou responda a umas perguntas rápidas.</p></div>
+        <div><div class="num">02</div><h3 data-i18n="how.2.t">Preço claro</h3><p data-i18n="how.2.p">Recebe uma estimativa logo, e a confirmação por WhatsApp.</p></div>
+        <div><div class="num">03</div><h3 data-i18n="how.3.t">Nós levamos</h3><p data-i18n="how.3.p">Recolhemos, transportamos e entregamos, com cuidado.</p></div>
       </div>
     </div>
   </section>
 
   <section class="block">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="svc.eyebrow"></p>
-      <h2 style="margin-top:10px" data-i18n="svc.title"></h2>
+      <p class="eyebrow" data-i18n="svc.eyebrow">Serviços</p>
+      <h2 style="margin-top:10px" data-i18n="svc.title">O que transportamos</h2>
       <div class="services">
-        <div class="service"><span class="k">01</span><div><h3 data-i18n="svc.1.t"></h3><p data-i18n="svc.1.p"></p></div></div>
-        <div class="service"><span class="k">02</span><div><h3 data-i18n="svc.2.t"></h3><p data-i18n="svc.2.p"></p></div></div>
-        <div class="service"><span class="k">03</span><div><h3 data-i18n="svc.3.t"></h3><p data-i18n="svc.3.p"></p></div></div>
-        <div class="service"><span class="k">04</span><div><h3 data-i18n="svc.4.t"></h3><p data-i18n="svc.4.p"></p></div></div>
-        <div class="service"><span class="k">05</span><div><h3 data-i18n="svc.5.t"></h3><p data-i18n="svc.5.p"></p></div></div>
-        <div class="service"><span class="k">06</span><div><h3 data-i18n="svc.6.t"></h3><p data-i18n="svc.6.p"></p></div></div>
+        <div class="service"><span class="k">01</span><div><h3 data-i18n="svc.1.t">Móveis e eletrodomésticos</h3><p data-i18n="svc.1.p">Sofás, camas, armários, frigoríficos, máquinas.</p></div></div>
+        <div class="service"><span class="k">02</span><div><h3 data-i18n="svc.2.t">Pequenas mudanças</h3><p data-i18n="svc.2.p">Estúdios e T1 em Lisboa e arredores.</p></div></div>
+        <div class="service"><span class="k">03</span><div><h3 data-i18n="svc.3.t">Longa distância</h3><p data-i18n="svc.3.p">Lisboa ⇄ Porto ⇄ Algarve, em rotas partilhadas mais baratas.</p></div></div>
+        <div class="service"><span class="k">04</span><div><h3 data-i18n="svc.4.t">Empresas</h3><p data-i18n="svc.4.p">Entregas recorrentes, paletes e rotas fixas.</p></div></div>
+        <div class="service"><span class="k">05</span><div><h3 data-i18n="svc.5.t">Motas e scooters</h3><p data-i18n="svc.5.p">Bem presas, de porta a porta.</p></div></div>
+        <a class="service" href="montagem-moveis-lisboa.html" style="text-decoration:none"><span class="k">06</span><div><h3 data-i18n="svc.6.t" style="text-decoration:underline;text-underline-offset:5px">Recolha IKEA + montagem</h3><p data-i18n="svc.6.p">Recolhemos, entregamos e montamos os seus móveis.</p></div></a>
       </div>
     </div>
   </section>
@@ -130,8 +134,8 @@
   <section style="padding:0 0 72px">
     <div class="wrap">
       <div class="band">
-        <div><h2 data-i18n="band.title"></h2><p data-i18n="band.text"></p></div>
-        <a class="btn" href="#" data-wa-direct data-wa-icon><span data-i18n="band.cta"></span></a>
+        <div><h2 data-i18n="band.title">Prefere falar diretamente?</h2><p data-i18n="band.text">Envie-nos uma mensagem. Respondemos rápido.</p></div>
+        <a class="btn" href="#" data-wa-direct data-wa-icon><span data-i18n="band.cta">Abrir WhatsApp</span></a>
       </div>
     </div>
   </section>
