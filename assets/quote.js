@@ -88,16 +88,33 @@
     ctx.drawImage(p.img, 0, 0, p.canvas.width, p.canvas.height);
     const s = p.canvas.width / p.img.width;
     ctx.lineWidth = Math.max(2, p.canvas.width / 180);
-    ctx.font = `600 ${Math.max(12, p.canvas.width / 30)}px Inter, sans-serif`;
+    const fs = Math.round(Math.max(12, p.canvas.width / 30));
+    ctx.font = `600 ${fs}px Inter, sans-serif`;
     (p.detections || []).forEach(d => {
       const [x, y, w, h] = d.bbox.map(v => v * s);
       ctx.strokeStyle = "#fff"; ctx.strokeRect(x, y, w, h);
       ctx.strokeStyle = "#000"; ctx.strokeRect(x + ctx.lineWidth, y + ctx.lineWidth, w - 2 * ctx.lineWidth, h - 2 * ctx.lineWidth);
       const label = name(d.item);
-      const tw = ctx.measureText(label).width + 12, th = parseInt(ctx.font.match(/\d+/)[0]) + 8;
+      const tw = ctx.measureText(label).width + 12, th = fs + 10;
       ctx.fillStyle = "#000"; ctx.fillRect(x, Math.max(0, y - th), tw, th);
       ctx.fillStyle = "#fff"; ctx.fillText(label, x + 6, Math.max(0, y - th) + th - 7);
     });
+  }
+
+  // the model sometimes returns two boxes for one object: keep the best one
+  function overlap(a, b) {
+    const [ax, ay, aw, ah] = a.bbox, [bx, by, bw, bh] = b.bbox;
+    const iw = Math.max(0, Math.min(ax + aw, bx + bw) - Math.max(ax, bx));
+    const ih = Math.max(0, Math.min(ay + ah, by + bh) - Math.max(ay, by));
+    const inter = iw * ih, small = Math.min(aw * ah, bw * bh);
+    return small ? inter / small : 0;
+  }
+  function dedupe(list) {
+    const kept = [];
+    list.sort((a, b) => b.score - a.score).forEach(d => {
+      if (!kept.some(k => k.item === d.item && overlap(k, d) > 0.5)) kept.push(d);
+    });
+    return kept;
   }
 
   async function analyze() {
@@ -112,7 +129,7 @@
       let found = 0;
       for (const p of photos) {
         const preds = await model.detect(p.img, 20, MIN_SCORE);
-        p.detections = preds.filter(d => cocoMap[d.class]).map(d => ({ ...d, item: cocoMap[d.class] }));
+        p.detections = dedupe(preds.filter(d => cocoMap[d.class]).map(d => ({ ...d, item: cocoMap[d.class] })));
         p.detections.forEach(d => {
           const it = items[d.item] || (items[d.item] = { qty: 0, ai: 0 });
           it.qty++; it.ai++; found++;
@@ -144,7 +161,7 @@
     const list = $("#q-items"); list.innerHTML = "";
     Object.entries(items).forEach(([id, it]) => {
       const row = document.createElement("div"); row.className = "item";
-      row.innerHTML = `<span class="name">${name(id)}${it.ai ? '<span class="ai">IA</span>' : ""}</span>
+      row.innerHTML = `<span class="name">${name(id)}${it.ai ? '<span class="ai">' + t("q.ai") + '</span>' : ""}</span>
         <span class="qty"><button type="button" data-d="-1" aria-label="-">−</button><span>${it.qty}</span><button type="button" data-d="1" aria-label="+">+</button></span>`;
       row.querySelectorAll("button").forEach(b => b.onclick = () => {
         it.qty += +b.dataset.d; if (it.qty <= 0) delete items[id]; else if (it.ai > it.qty) it.ai = it.qty; render();
