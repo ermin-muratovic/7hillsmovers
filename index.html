@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 Hills Movers · Mudanças e transportes em Lisboa</title>
+<meta name="description" content="Mudanças, móveis e transportes em Lisboa e por todo o país. Tire uma foto e receba uma estimativa em segundos.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+<header class="top"></header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+        <h1 style="margin-top:14px" data-i18n="hero.title"></h1>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <p class="gag" data-i18n="hero.gag"></p>
+        <div class="hero-ctas">
+          <a class="btn" href="transporte.html" data-i18n="hero.cta1"></a>
+          <a class="btn ghost" href="#" data-wa-direct data-wa-icon><span data-i18n="hero.cta2"></span></a>
+        </div>
+        <svg class="hills" viewBox="0 0 520 110" aria-hidden="true">
+          <path d="M0 110 L0 92 L38 60 L70 84 L112 38 L150 74 L190 50 L226 80 L268 26 L310 72 L350 46 L388 82 L432 40 L476 76 L520 58 L520 110 Z" fill="#0A0A0A"/>
+        </svg>
+      </div>
+
+      <!-- Featured: AI photo quote -->
+      <div class="quote" id="quote">
+        <div class="quote-head"><h3 data-i18n="q.title"></h3><span class="badge" data-i18n="q.badge"></span></div>
+        <div class="quote-body">
+          <div class="drop" id="q-drop" role="button" tabindex="0">
+            <div class="ico">📸</div>
+            <strong data-i18n="q.drop"></strong>
+            <span data-i18n="q.dropsub"></span>
+          </div>
+          <input type="file" id="q-file" accept="image/*" multiple hidden>
+          <div class="thumbs" id="q-thumbs"></div>
+          <button class="btn block" id="q-analyze" type="button" style="margin-top:14px" disabled data-i18n="q.analyze"></button>
+          <p class="status" id="q-status"></p>
+          <p style="font-size:14px;margin-top:4px"><a href="#" id="q-manual" class="muted" data-i18n="q.manual"></a></p>
+
+          <div id="q-items-wrap" hidden>
+            <div class="items" id="q-items"></div>
+            <div class="add-row">
+              <select id="q-add" aria-label="Add item"></select>
+              <button class="btn ghost" type="button" id="q-addbtn" data-i18n="q.addbtn" style="padding:10px 18px"></button>
+            </div>
+            <div class="opts">
+              <div class="full"><label for="q-route" data-i18n="q.route"></label>
+                <select id="q-route">
+                  <option value="city" data-i18n="q.route.city"></option>
+                  <option value="area" data-i18n="q.route.area"></option>
+                  <option value="long" data-i18n="q.route.long"></option>
+                </select></div>
+              <div><label for="q-help" data-i18n="q.help"></label>
+                <select id="q-help">
+                  <option value="driver" data-i18n="q.help.driver"></option>
+                  <option value="none" data-i18n="q.help.none"></option>
+                  <option value="two" data-i18n="q.help.two"></option>
+                </select></div>
+              <div><label for="q-floors" data-i18n="q.floors"></label>
+                <input id="q-floors" type="number" min="0" max="20" value="0" inputmode="numeric"></div>
+            </div>
+            <p class="status" id="q-empty" data-i18n="q.empty"></p>
+            <div class="result" id="q-result" hidden>
+              <div class="eyebrow" style="color:#A8A8A8" data-i18n="q.estimate"></div>
+              <div class="price" id="q-price"></div>
+              <div class="meta" id="q-meta"></div>
+              <div class="bar"><i id="q-bar"></i></div>
+              <p class="note" data-i18n="q.note"></p>
+              <button class="btn block" type="button" id="q-book" data-wa-icon><span data-i18n="q.book"></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="paths.eyebrow"></p>
+      <h2 style="margin-top:10px" data-i18n="paths.title"></h2>
+      <div class="paths">
+        <a class="path" href="transporte.html">
+          <span class="tag" data-i18n="paths.one.tag"></span><h3 data-i18n="paths.one.title"></h3>
+          <p data-i18n="paths.one.text"></p><span class="go" data-i18n="paths.go"></span></a>
+        <a class="path" href="empresas.html">
+          <span class="tag" data-i18n="paths.biz.tag"></span><h3 data-i18n="paths.biz.title"></h3>
+          <p data-i18n="paths.biz.text"></p><span class="go" data-i18n="paths.go"></span></a>
+        <a class="path" href="motoristas.html">
+          <span class="tag" data-i18n="paths.drv.tag"></span><h3 data-i18n="paths.drv.title"></h3>
+          <p data-i18n="paths.drv.text"></p><span class="go" data-i18n="paths.go"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="how.eyebrow"></p>
+      <h2 style="margin-top:10px" data-i18n="how.title"></h2>
+      <div class="how">
+        <div><div class="num">01</div><h3 data-i18n="how.1.t"></h3><p data-i18n="how.1.p"></p></div>
+        <div><div class="num">02</div><h3 data-i18n="how.2.t"></h3><p data-i18n="how.2.p"></p></div>
+        <div><div class="num">03</div><h3 data-i18n="how.3.t"></h3><p data-i18n="how.3.p"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="svc.eyebrow"></p>
+      <h2 style="margin-top:10px" data-i18n="svc.title"></h2>
+      <div class="services">
+        <div class="service"><span class="k">01</span><div><h3 data-i18n="svc.1.t"></h3><p data-i18n="svc.1.p"></p></div></div>
+        <div class="service"><span class="k">02</span><div><h3 data-i18n="svc.2.t"></h3><p data-i18n="svc.2.p"></p></div></div>
+        <div class="service"><span class="k">03</span><div><h3 data-i18n="svc.3.t"></h3><p data-i18n="svc.3.p"></p></div></div>
+        <div class="service"><span class="k">04</span><div><h3 data-i18n="svc.4.t"></h3><p data-i18n="svc.4.p"></p></div></div>
+        <div class="service"><span class="k">05</span><div><h3 data-i18n="svc.5.t"></h3><p data-i18n="svc.5.p"></p></div></div>
+        <div class="service"><span class="k">06</span><div><h3 data-i18n="svc.6.t"></h3><p data-i18n="svc.6.p"></p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 72px">
+    <div class="wrap">
+      <div class="band">
+        <div><h2 data-i18n="band.title"></h2><p data-i18n="band.text"></p></div>
+        <a class="btn" href="#" data-wa-direct data-wa-icon><span data-i18n="band.cta"></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js" defer></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/quote.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conduza connosco · 7 Hills Movers</title>
+<meta name="description" content="Procuramos motoristas em Lisboa. Nós temos a carrinha.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="drivers">
+<header class="top"></header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="d.eyebrow"></p>
+      <h1 style="font-size:clamp(38px,5.5vw,64px);margin-top:10px" data-i18n="d.title"></h1>
+      <p data-i18n="d.lead"></p>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding:40px 24px 80px;max-width:860px">
+    <div class="perks">
+      <div class="perk"><b data-i18n="d.perk1"></b><span data-i18n="d.perk1.s"></span></div>
+      <div class="perk"><b data-i18n="d.perk2"></b><span data-i18n="d.perk2.s"></span></div>
+      <div class="perk"><b data-i18n="d.perk3"></b><span data-i18n="d.perk3.s"></span></div>
+    </div>
+
+    <h2 style="font-size:30px;margin-bottom:22px" data-i18n="d.form.h"></h2>
+    <form id="dform" novalidate>
+      <div class="row2">
+        <div class="field"><label for="name" data-i18n="common.name"></label><input id="name" name="name" required autocomplete="name" data-label="common.name"></div>
+        <div class="field"><label for="phone" data-i18n="common.phone"></label><input id="phone" name="phone" type="tel" required placeholder="+351 …" data-label="common.phone"></div>
+      </div>
+
+      <label data-i18n="d.licence"></label>
+      <div class="choices" style="margin-bottom:16px" data-group="d.licence">
+        <label class="choice"><input type="checkbox" name="licence" value="B" checked><span><b data-i18n="d.licence.b"></b></span></label>
+        <label class="choice"><input type="checkbox" name="licence" value="BE"><span><b data-i18n="d.licence.be"></b></span></label>
+        <label class="choice"><input type="checkbox" name="licence" value="C"><span><b data-i18n="d.licence.c"></b></span></label>
+      </div>
+
+      <div class="row2">
+        <div class="field"><label for="exp" data-i18n="d.exp"></label><input id="exp" name="exp" type="number" min="0" max="50" required data-label="d.exp"></div>
+        <div class="field"><label for="area" data-i18n="d.area"></label><input id="area" name="area" required data-i18n-ph="d.area.ph" data-label="d.area"></div>
+      </div>
+
+      <label data-i18n="d.avail"></label>
+      <div class="choices" style="margin-bottom:16px" data-group="d.avail">
+        <label class="choice"><input type="checkbox" name="avail" value="full"><span><b data-i18n="d.avail.full"></b></span></label>
+        <label class="choice"><input type="checkbox" name="avail" value="part" checked><span><b data-i18n="d.avail.part"></b></span></label>
+        <label class="choice"><input type="checkbox" name="avail" value="week"><span><b data-i18n="d.avail.week"></b></span></label>
+      </div>
+
+      <div class="field"><label for="langs" data-i18n="d.langs"></label><input id="langs" name="langs" data-i18n-ph="d.langs.ph" data-label="d.langs"></div>
+      <label class="check" style="margin:4px 0 18px"><input type="checkbox" name="activity" data-flag="d.activity"> <span data-i18n="d.activity"></span></label>
+      <div class="field"><label for="msg" data-i18n="common.message"></label><textarea id="msg" name="msg" data-label="common.message"></textarea></div>
+      <div class="error-msg"></div>
+      <button class="btn" type="submit" data-wa-icon style="margin-top:6px"><span data-i18n="common.send"></span></button>
+      <p class="hint" data-i18n="common.review.p"></p>
+    </form>
+  </div>
+</main>
+
+<footer></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/forms.js"></script>
+<script>document.addEventListener("DOMContentLoaded", () => simpleForm("dform", "d.wa.title"));</script>
+</body>
+</html>
