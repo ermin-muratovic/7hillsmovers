@@ -6,7 +6,7 @@ window.SITE = {
 
 (function () {
   const WA_ICON = '<svg class="wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21-3.72.98 1-3.63-.24-.37a9.8 9.8 0 0 1-1.5-5.23c0-5.42 4.41-9.83 9.84-9.83 2.63 0 5.1 1.03 6.95 2.88a9.77 9.77 0 0 1 2.88 6.96c0 5.42-4.41 9.83-9.84 9.83zm8.37-18.2A11.76 11.76 0 0 0 12.05.13C5.5.13.17 5.46.17 12c0 2.1.55 4.14 1.59 5.94L.07 24l6.2-1.63a11.82 11.82 0 0 0 5.77 1.47h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.16-3.48-8.4z"/></svg>';
-  const LOGO = '<img src="assets/logo/logo-icon-azulejo.svg" alt="" width="36" height="36">';
+  const LOGO = '<img src="assets/logo/logo-96.png" alt="" width="40" height="40">';
   window.WA_ICON = WA_ICON;
 
   // ---------- language ----------
@@ -60,8 +60,8 @@ window.SITE = {
   }
   function footer() {
     return `<div class="wrap">
-      <div><strong style="color:var(--ink);font-family:var(--display)">7 Hills Movers</strong><br><span data-i18n="foot.city"></span>
-        <div class="demo-note" data-i18n="foot.demo"></div></div>
+      <div style="display:flex;gap:18px;align-items:center"><img src="assets/logo/logo.png" alt="7 Hills Movers" width="110" height="110" style="width:110px;height:110px"><div><strong style="color:var(--ink);font-family:var(--display)">7 Hills Movers</strong><br><span data-i18n="foot.city"></span>
+        <div class="demo-note" data-i18n="foot.demo"></div></div></div>
       <div>WhatsApp: <a href="https://wa.me/${SITE.whatsapp}" target="_blank" rel="noopener">${SITE.phoneDisplay}</a><br>© ${new Date().getFullYear()} 7 Hills Movers</div>
     </div>`;
   }
